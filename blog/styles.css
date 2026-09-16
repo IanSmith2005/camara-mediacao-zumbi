@@ -286,6 +286,9 @@ nav {
 .clip-card:hover .clip-cover img { transform: scale(1.06); }
 .clip-cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(26,42,62,0.6) 0%, transparent 45%); }
 .cover-veiculo-pill { position: absolute; top: 14px; left: 14px; z-index: 2; background: var(--dourado); color: var(--marinho); font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 12px; border-radius: 40px; }
+.clip-cover--sem-foto { display: flex; align-items: center; justify-content: center; background: linear-gradient(150deg, #1A2A3E 0%, #243a52 100%); }
+.clip-cover--sem-foto::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 90% at 80% 15%, rgba(189,152,84,0.4) 0%, transparent 70%); }
+.clip-cover--sem-foto span.clip-cover-label { position: relative; z-index: 1; font-family: 'Hackney','Barlow',sans-serif; font-size: 1.4rem; color: var(--creme); }
 /* ritmo alternado dourado / azul-aço */
 .clip-card:nth-child(even) .cover-veiculo-pill { background: var(--aco); color: var(--creme); }
 .clip-card:nth-child(even):hover { border-color: rgba(74,98,121,0.7); }
